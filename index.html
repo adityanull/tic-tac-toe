@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="stylesheet" href="../styles.css" />
+    <title>Tic Tac Toe</title>
+</head>
+<div class="watermark">adityanull</div>
+<body>
+    <h1>TIC TAC TOE</h1>
+    <div class="container">
+        <div class="tictactoe">
+            <form>
+                <div id="first line">
+                    <input type="button"  class="cell" value=" " data-index="0">
+                    <input type="button" class="cell" value=" " data-index="1">
+                    <input type="button"  class="cell"value=" " data-index="2">
+                </div>
+                <div id="2nd line">
+                    <input type="button" class="cell" value=" " data-index="3">
+                    <input type="button" class="cell" value=" "  data-index="4">
+                    <input type="button" class="cell" value=" "  data-index="5">
+                </div>
+                <div id="3rd line">
+                    <input type="button" class="cell" value=" " data-index="6">
+                    <input type="button" class="cell" value=" " data-index="7">
+                    <input type="button" class="cell" value=" " data-index="8">
+                </div>
+            </form>
+            <div class="resultParas">
+                <p >Winner: <span class="winner">  </span></p>
+                <p >Loser: <span class="loser">  </span></p>
+                <button id="restart">Restart</button>
+            </div>
+        </div>
+    </div>   
+</body>
+<script src="tictactoe.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.5.1/dist/confetti.browser.min.js"></script>
+
+</html>
